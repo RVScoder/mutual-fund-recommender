@@ -1,0 +1,8 @@
+__pycache__/
+venv/
+.venv/
+env/
+*.pkl
+*.joblib
+.vscode/
+.env
